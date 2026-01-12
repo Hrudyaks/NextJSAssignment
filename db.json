@@ -1,0 +1,341 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Interstellar",
+      "genre": "Sci-Fi",
+      "rating": 8.6,
+      "duration": "169 min",
+      "posterUrl": "https://via.placeholder.com/300x450",
+      "description": "A team of explorers travel through a wormhole in space.",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Inception",
+      "genre": "Action",
+      "rating": 8.8,
+      "duration": "148 min",
+      "posterUrl": "https://via.placeholder.com/300x450",
+      "description": "A thief steals information through dream-sharing technology.",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "genre": "Crime",
+      "rating": 9,
+      "duration": "152 min",
+      "posterUrl": "https://via.placeholder.com/300x450",
+      "description": "Batman faces the Joker, a criminal mastermind.",
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Avatar",
+      "genre": "Fantasy",
+      "rating": 7.9,
+      "duration": "162 min",
+      "posterUrl": "https://via.placeholder.com/300x450",
+      "description": "A marine on an alien planet becomes torn between two worlds.",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldana"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Zootopia",
+      "genre": "Fiction",
+      "rating": "9",
+      "duration": "1hr 48min",
+      "description": "Ginnifer Goodwin voices Judy Hopps, a determined rabbit and the city's first bunny cop, while Jason Bateman voices Nick Wilde, a cynical fox who becomes her partner. The ensemble cast includes Idris Elba as Chief Bogo, the tough cape buffalo police chief, and Jenny Slate as Dawn Bellwether, the assistant mayor. Shakira voices the pop star Gazelle, and Nate Torrence plays Officer Clawhauser, the charming cheetah receptionist.",
+      "posterUrl": "https://via.placeholder.com/300x450",
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Up",
+      "genre": "Fiction",
+      "rating": "9",
+      "duration": "1hr 36min",
+      "description": "Ed Asner leads the ensemble cast of the 2009 animated film Up as Carl Fredricksen, a widowed balloon salesman. The cast features Christopher Plummer as the antagonist Charles Muntz, and Jordan Nagai as Russell, a young Wilderness Explorer. Bob Peterson voices Dug, a talking dog, and John Ratzenberger appears as a construction foreman. Delroy Lindo and Jerome Ranft also voice supporting characters.",
+      "posterUrl": "https://via.placeholder.com/300x450",
+      "cast": [
+        "Pete Docter",
+        "Ed Asner"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "movieId": 1,
+      "userName": "moviebuff123",
+      "rating": 4,
+      "comment": "An epic journey through space and time. A must-watch!"
+    },
+    {
+      "id": "2",
+      "movieId": 2,
+      "userName": "cinemalover",
+      "rating": 3,
+      "comment": "A mind-bending thriller with stunning visuals."
+    },
+    {
+      "id": "3",
+      "movieId": 2,
+      "userName": "cinemakiller",
+      "rating": 3,
+      "comment": "A mind-bending thriller with stunning visuals."
+    },
+    {
+      "id": "4",
+      "movieId": 1,
+      "userName": "stargazer",
+      "rating": 5,
+      "comment": "Absolutely loved the concept and execution!"
+    },
+    {
+      "id": "5",
+      "userName": "MovieBuzzer",
+      "rating": "5",
+      "comment": "An exciting, funny, and poignant adventure",
+      "movieId": 1
+    },
+    {
+      "id": "3976",
+      "userName": "Buzzer",
+      "rating": "5",
+      "comment": "An exciting, funny, and poignant adventure",
+      "movieId": "1"
+    },
+    {
+      "id": "fa8b",
+      "userName": "Bigbee",
+      "rating": "5",
+      "comment": "I absolutely love this film and the music It was just so emotional. and h just so so good i I hope you guys enjoyed yourself i hope you had a good time please like and subscribe and I will see you all next time stay cozy.",
+      "movieId": "6"
+    },
+    {
+      "id": "4fdd",
+      "userName": "Bigbee",
+      "rating": "5",
+      "comment": "NOBODY was prepared for the first 10 minutes of this movie. They kept it completely hidden from all the marketing. Imagine going as a sweet fresh faced little child going to see this in theaters thinking it was gonna be a fun story about a man flying his house with balloons...",
+      "movieId": "6"
+    },
+    {
+      "id": "68bc",
+      "userName": "BumbleBee",
+      "rating": "4",
+      "comment": "I can't think of any other movie that can compare to Zootopia , and Disney once again hit it out of the park.",
+      "movieId": "5"
+    },
+    {
+      "id": "501d",
+      "userName": "Wonderwoman",
+      "rating": "3",
+      "comment": "It's amazing how they could produce a movie with simple jokes suitable for kids yet still silently addressing real-life issues at the same time.",
+      "movieId": "5"
+    },
+    {
+      "id": "136b",
+      "userName": "Flash",
+      "rating": "4",
+      "comment": "This movie is smart. It takes its chosen issues head on, but in a way that lets everyone feel like it's talking about them.",
+      "movieId": "5"
+    },
+    {
+      "id": "c9e1",
+      "userName": "IronMan",
+      "rating": "4",
+      "comment": "This movie just did everything so right it is the ultimate Triumph of good over evil.",
+      "movieId": "3"
+    },
+    {
+      "id": "4a10",
+      "userName": "Captain America",
+      "rating": "5",
+      "comment": "The Dark Knight is dark in tone, incredibly well written, well acted and deserves to go down in both financial history and fan history as a remarkable achievement in movie making.",
+      "movieId": "3"
+    },
+    {
+      "id": "3375",
+      "userName": "BumbleBee",
+      "rating": "5",
+      "comment": "I think the world-building was really good. Especially for having to create an entire universe in one movie, I feel like I really did get a sense for Na'Vi culture and spirituality, and it was enjoyable to boot.",
+      "movieId": "4"
+    },
+    {
+      "id": "578e",
+      "userName": "Buzzer",
+      "rating": "4",
+      "comment": "The film left me completely cold. Effects over story to the max. Speaking of story, I can only assume the IP of the entire Pocahontas story is in the public domain or Disney would have successfully sued Cameron for all of Avatar revenue.",
+      "movieId": "4"
+    }
+  ],
+  "theatres": [
+    {
+      "id": "1",
+      "movieId": 1,
+      "name": "PVR Cinemas",
+      "location": "Bangalore",
+      "shows": [
+        "10:00 AM",
+        "2:00 PM",
+        "7:00 PM"
+      ]
+    },
+    {
+      "id": "2",
+      "movieId": 1,
+      "name": "INOX",
+      "location": "Bangalore",
+      "shows": [
+        "11:00 AM",
+        "4:00 PM",
+        "9:00 PM"
+      ]
+    },
+    {
+      "id": "3",
+      "movieId": 2,
+      "name": "Cinepolis",
+      "location": "Mumbai",
+      "shows": [
+        "9:30 AM",
+        "1:30 PM",
+        "6:30 PM"
+      ]
+    },
+    {
+      "id": "4",
+      "movieId": 3,
+      "name": "PVR Icon",
+      "location": "Delhi",
+      "shows": [
+        "12:00 PM",
+        "5:00 PM",
+        "10:00 PM"
+      ]
+    },
+    {
+      "id": "5",
+      "movieId": 2,
+      "name": "Local Theatre",
+      "location": "Pune",
+      "shows": [
+        "3:00 PM",
+        "8:00 PM"
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "id": "1",
+      "theatreId": 1,
+      "rows": [
+        {
+          "rowLabel": "A",
+          "seats": [
+            {
+              "number": 1,
+              "available": true
+            },
+            {
+              "number": 2,
+              "available": false
+            },
+            {
+              "number": 3,
+              "available": true
+            },
+            {
+              "number": 4,
+              "available": true
+            }
+          ]
+        },
+        {
+          "rowLabel": "B",
+          "seats": [
+            {
+              "number": 1,
+              "available": true
+            },
+            {
+              "number": 2,
+              "available": true
+            },
+            {
+              "number": 3,
+              "available": false
+            },
+            {
+              "number": 4,
+              "available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "theatreId": 2,
+      "rows": [
+        {
+          "rowLabel": "A",
+          "seats": [
+            {
+              "number": 1,
+              "available": false
+            },
+            {
+              "number": 2,
+              "available": false
+            },
+            {
+              "number": 3,
+              "available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "theatreId": 3,
+      "rows": [
+        {
+          "rowLabel": "C",
+          "seats": [
+            {
+              "number": 1,
+              "available": true
+            },
+            {
+              "number": 2,
+              "available": true
+            },
+            {
+              "number": 3,
+              "available": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

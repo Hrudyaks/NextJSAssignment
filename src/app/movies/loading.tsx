@@ -1,0 +1,9 @@
+const Loading = () => {
+  return (
+    <div className="fixed inset-0 flex items-center justify-center bg-white/70 z-50">
+        <div className="h-10 w-10 animate-spin rounded-full border-4 border-gray-300 border-t-indigo-600"></div>
+    </div>
+  )
+}
+
+export default Loading
